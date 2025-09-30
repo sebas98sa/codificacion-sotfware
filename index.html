@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GA9-220501096-AA1-EV01: Análisis de Estrategias y Herramientas de Pruebas</title>
+  <!-- Carga de Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* NUEVA PALETA DE COLORES PROFESIONAL */
+    :root {
+      --primary-color: #3730a3; /* Deep Indigo (Autoridad y Profesionalismo) */
+      --secondary-color: #f59e0b; /* Warm Amber (Aceto Moderno) */
+      --bg-color: #f9f9f9; /* Off-White (Fondo limpio) */
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-color);
+      color: #1f2937; /* Dark text */
+    }
+    .header-bg {
+      /* Degradado basado en el nuevo color primario */
+      background: linear-gradient(135deg, var(--primary-color) 0%, #1e40af 100%);
+    }
+    .card {
+      transition: transform 0.3s, box-shadow 0.3s;
+      border-radius: 0.75rem; /* Rounded corners */
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.15);
+    }
+    .section-header {
+      border-bottom: 3px solid var(--secondary-color);
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header y Título Principal (más formal) -->
+<header class="header-bg text-white py-16 px-4 sm:px-6 lg:px-8 shadow-xl">
+  <div class="max-w-7xl mx-auto">
+    <p class="text-lg font-light opacity-80 mb-2">
+      EVIDENCIA DE CONOCIMIENTO GA9-220501096-AA1-EV01
+    </p>
+    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-4">
+      Análisis de Estrategias y Herramientas para la Garantía de Calidad del Software (SQA)
+    </h1>
+    <p class="mt-4 text-xl font-medium opacity-95 border-t border-white border-opacity-30 pt-3">
+      Taller sobre la codificación y validación funcional de módulos críticos.
+    </p>
+  </div>
+</header>
+
+<!-- Contenido Principal: Respuestas y Tareas -->
+<main class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+
+  <!-- Introducción y Justificación del SQA -->
+  <section class="mb-16 p-8 bg-white rounded-xl shadow-2xl border-l-8 border-secondary-color">
+    <h2 class="text-3xl font-bold text-gray-800 mb-4">Marco Contextual: La Importancia del Software Quality Assurance (SQA)</h2>
+    <p class="text-gray-700 leading-relaxed text-lg">
+      La solución de software, entendida como un ecosistema de elementos para la **administración y tratamiento de datos**, requiere una **validación rigurosa** para asegurar su **fiabilidad, rendimiento y cumplimiento** con los requisitos funcionales y no funcionales. Este taller se centra en la aplicación práctica de los conocimientos adquiridos en el componente formativo "Las Pruebas de Software" para garantizar la **integridad y robustez** de los módulos codificados en el proyecto actual.
+    </p>
+  </section>
+
+  <!-- Sección 1: Taxonomía y Análisis de Pruebas -->
+  <section class="mb-16">
+    <h2 class="text-3xl font-extrabold text-gray-900 mb-10 pb-3 section-header">1. Taxonomía de Pruebas de Software: Características Fundamentales y Valor Agregado</h2>
+
+    <p class="text-xl text-gray-700 mb-8">
+      Las pruebas se organizan jerárquicamente, a menudo siguiendo el **Modelo V** o la **Pirámide de Pruebas**, para maximizar la detección temprana de defectos.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Tarjeta: Pruebas Unitarias -->
+      <div class="card bg-white p-6 shadow-xl border-t-4 border-green-600">
+        <h3 class="text-xl font-bold text-gray-900 mb-3 flex items-center">
+          Pruebas Unitarias (Unit Testing)
+        </h3>
+        <p class="text-sm text-gray-500 mb-3 font-semibold">Técnica: Caja Blanca | Enfoque: Módulo</p>
+        <p class="text-gray-700 mb-2 leading-snug">
+          **Características:** Verificación del comportamiento de los componentes de código más atómicos (métodos, funciones). Son fundamentales para la **modularidad y el diseño de bajo acoplamiento**.
+        </p>
+        <p class="text-secondary-color font-bold">
+          **Valor Agregado:** Detección de *bugs* en etapas iniciales del ciclo de desarrollo (shift-left testing) y habilitación de **Refactorización Segura**.
+        </p>
+      </div>
+
+      <!-- Tarjeta: Pruebas de Integración -->
+      <div class="card bg-white p-6 shadow-xl border-t-4 border-yellow-600">
+        <h3 class="text-xl font-bold text-gray-900 mb-3 flex items-center">
+          Pruebas de Integración (Integration Testing)
+        </h3>
+        <p class="text-sm text-gray-500 mb-3 font-semibold">Técnica: Caja Gris | Enfoque: Interfaces</p>
+        <p class="text-gray-700 mb-2 leading-snug">
+          **Características:** Evaluación de la interacción y flujo de datos entre subsistemas o componentes interconectados (ej. módulos y bases de datos, APIs de terceros).
+        </p>
+        <p class="text-secondary-color font-bold">
+          **Valor Agregado:** Identificación de problemas de **incompatibilidad y contratos de servicio** entre módulos dependientes.
+        </p>
+      </div>
+
+      <!-- Tarjeta: Pruebas de Sistema -->
+      <div class="card bg-white p-6 shadow-xl border-t-4 border-red-600">
+        <h3 class="text-xl font-bold text-gray-900 mb-3 flex items-center">
+          Pruebas de Sistema (System Testing)
+        </h3>
+        <p class="text-sm text-gray-500 mb-3 font-semibold">Técnica: Caja Negra | Enfoque: Requisitos</p>
+        <p class="text-gray-700 mb-2 leading-snug">
+          **Características:** Validación del comportamiento del sistema integrado en su totalidad, verificando que cumpla con todos los **requisitos funcionales y no funcionales** especificados.
+        </p>
+        <p class="text-secondary-color font-bold">
+          **Valor Agregado:** Confirma la **funcionalidad global** y la interacción con el entorno operativo simulado.
+        </p>
+      </div>
+
+      <!-- Tarjeta: Pruebas de Aceptación -->
+      <div class="card bg-white p-6 shadow-xl border-t-4 border-purple-600">
+        <h3 class="text-xl font-bold text-gray-900 mb-3 flex items-center">
+          Pruebas de Aceptación (UAT - User Acceptance Testing)
+        </h3>
+        <p class="text-sm text-gray-500 mb-3 font-semibold">Técnica: Caja Negra | Enfoque: Negocio</p>
+        <p class="text-gray-700 mb-2 leading-snug">
+          **Características:** Ejecutadas por el cliente o los *stakeholders* para confirmar que la solución resuelve el **problema de negocio** y es adecuada para la entrega final.
+        </p>
+        <p class="text-secondary-color font-bold">
+          **Valor Agregado:** Mitigación del **riesgo de rechazo** por parte del cliente y confirmación de la **usabilidad y adecuación**.
+        </p>
+      </div>
+
+      <!-- Tarjeta: Pruebas de Rendimiento -->
+      <div class="card bg-white p-6 shadow-xl border-t-4 border-pink-600">
+        <h3 class="text-xl font-bold text-gray-900 mb-3 flex items-center">
+          Pruebas de Rendimiento (Performance Testing)
+        </h3>
+        <p class="text-sm text-gray-500 mb-3 font-semibold">Técnica: No Funcional | Enfoque: Capacidad</p>
+        <p class="text-gray-700 mb-2 leading-snug">
+          **Características:** Se centran en métricas de velocidad, estabilidad y capacidad de respuesta bajo diferentes cargas de trabajo (Ej. Pruebas de Carga y Estrés).
+        </p>
+        <p class="text-secondary-color font-bold">
+          **Valor Agregado:** Asegura la **escalabilidad** y previene la degradación del servicio ante picos de demanda.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección 2: Aplicación de Estrategia al Proyecto Específico -->
+  <section class="mb-16 p-8 bg-blue-50 rounded-xl shadow-inner border-l-4 border-primary-color">
+    <h2 class="text-3xl font-extrabold text-gray-900 mb-6 pb-2 section-header">2. Definición Estratégica: Adaptación de la Tipología de Pruebas al Proyecto de Software</h2>
+
+    <p class="text-lg text-gray-800 leading-relaxed mb-4">
+      En esta sección del informe, usted debe realizar un **análisis de riesgo** sobre su solución de software para justificar la elección de los tipos de pruebas más adecuados.
+    </p>
+
+    <div class="bg-white p-5 rounded-lg border border-blue-200">
+      <p class="font-bold text-primary-color mb-3">Lineamientos para el Análisis:</p>
+      <ul class="list-disc list-inside text-gray-600 space-y-2 ml-4">
+        <li><strong class="text-gray-900">Análisis de Prioridad:</strong> Identifique los **componentes de mayor riesgo** (lógica financiera, seguridad, manejo de datos críticos).</li>
+        <li><strong class="text-gray-900">Justificación Técnica:</strong> Explique por qué el uso de **Pruebas Unitarias** es indispensable para la calidad del código, y por qué las **Pruebas de Integración** son esenciales para validar las dependencias externas (bases de datos, servicios, etc.).</li>
+        <li><strong class="text-gray-900">Validación de Usuario:</strong> Determine si las **Pruebas de Aceptación (UAT)** son necesarias y cómo se alinearían con los escenarios de negocio del cliente.</li>
+      </ul>
+      <p class="mt-4 text-sm text-red-700 font-medium">
+        *El rigor de la justificación es clave: sus elecciones deben basarse en la arquitectura y los requisitos del producto.*
+      </p>
+    </div>
+  </section>
+
+  <!-- Sección 3, 4 y 5: Implementación Práctica y Documentación -->
+  <section class="mb-16 p-8 bg-white rounded-xl shadow-lg border-t-8 border-secondary-color">
+    <h2 class="text-3xl font-extrabold text-gray-900 mb-6 pb-2 section-header">3, 4 & 5. Ejecución Metodológica y Generación de Evidencia</h2>
+
+    <div class="space-y-10">
+      <!-- Herramienta e Instalación -->
+      <div>
+        <h3 class="text-2xl font-bold text-primary-color mb-3 border-l-4 border-primary-color pl-2">3. Investigación e Implementación de la Herramienta de Testing</h3>
+        <p class="text-gray-700 mb-4">
+          El proceso inicia con la investigación y selección de una herramienta que soporte la tipología de pruebas definida en la sección 2.
+        </p>
+        <div class="bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-600 text-gray-700">
+          <p class="font-bold">Estructura de la Evidencia:</p>
+          <p>Documentar la **metodología de investigación**, el **proceso de instalación paso a paso** en el entorno local (incluyendo prerrequisitos) y la **justificación técnica** de la elección (ej. compatibilidad con el lenguaje/framework de desarrollo, curva de aprendizaje y soporte de la comunidad).</p>
+        </div>
+      </div>
+
+      <!-- Pruebas Básicas y Capturas de Pantalla -->
+      <div>
+        <h3 class="text-2xl font-bold text-primary-color mb-3 border-l-4 border-primary-color pl-2">4. Ejecución de Casos de Prueba Críticos y Evidencia Gráfica</h3>
+        <p class="text-gray-700 mb-4">
+          Ejecute un conjunto de pruebas **funcionales o no funcionales** utilizando la herramienta seleccionada. Los casos de prueba deben ser definidos y documentados previamente.
+        </p>
+        <div class="bg-green-50 p-4 rounded-lg border-l-4 border-green-600 text-gray-700">
+          <p class="font-bold">Requisito de Evidencia:</p>
+          <p>Anexar **capturas de pantalla de alta calidad** que documenten: 1) La **configuración** del caso de prueba, 2) La **ejecución** de la prueba, y 3) Los **resultados** finales (incluyendo el *status* de aprobación/fallo).</p>
+        </div>
+      </div>
+
+      <!-- Resumen de Pruebas -->
+      <div>
+        <h3 class="text-2xl font-bold text-primary-color mb-3 border-l-4 border-primary-color pl-2">5. Informe Ejecutivo y Conclusiones del Ciclo de Pruebas</h3>
+        <p class="text-gray-700 mb-4">
+          El resumen debe ser un informe conciso que analice los hallazgos y su impacto en la calidad del módulo probado.
+        </p>
+        <div class="bg-indigo-50 p-4 rounded-lg border-l-4 border-indigo-600 text-gray-700">
+          <p class="font-bold">Contenido del Resumen:</p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+            <li>**Objetivo de la Iteración:** ¿Qué se buscaba validar?</li>
+            <li>**Método y Condiciones:** Entorno de prueba y configuraciones relevantes.</li>
+            <li>**Resultados Cuantitativos:** $N$ casos ejecutados, $N_{pass}$ aprobados, $N_{fail}$ fallidos.</li>
+            <li>**Análisis de Defectos:** Descripción de los fallos críticos encontrados.</li>
+            <li>**Conclusión de Estabilidad:** Juicio profesional sobre la calidad del módulo probado.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bloque Final: Normas de Presentación Académica -->
+  <section class="mb-16 p-8 bg-gray-800 rounded-xl text-white shadow-2xl">
+    <h2 class="text-3xl font-extrabold mb-6 section-header border-white border-opacity-30 pb-2">Estructura Formal del Informe Académico (GFPI-F-135 V01)</h2>
+    <p class="text-gray-300 mb-6">
+      El documento final debe seguir las normas básicas de presentación formal, asegurando la coherencia y profesionalismo del informe.
+    </p>
+    <ul class="space-y-4 font-medium text-lg">
+      <li class="flex items-start">
+        <span class="text-secondary-color mr-3 text-xl font-extrabold">&bull;</span>
+        **Portada Académica:** Información institucional completa (programa, aprendiz, instructor, fecha).
+      </li>
+      <li class="flex items-start">
+        <span class="text-secondary-color mr-3 text-xl font-extrabold">&bull;</span>
+        **Introducción:** Contextualización del SQA y justificación del taller dentro del Ciclo de Vida del Desarrollo de Software (SDLC).
+      </li>
+      <li class="flex items-start">
+        <span class="text-secondary-color mr-3 text-xl font-extrabold">&bull;</span>
+        **Desarrollo:** Integración de las respuestas a las preguntas orientadoras (Secciones 1 a 5) con anexos de evidencia gráfica.
+      </li>
+      <li class="flex items-start">
+        <span class="text-secondary-color mr-3 text-xl font-extrabold">&bull;</span>
+        **Conclusiones:** Reflexiones críticas sobre los aprendizajes, la utilidad de las pruebas y las mejoras propuestas para el proyecto.
+      </li>
+    </ul>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-white py-6 mt-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm opacity-70">
+    © Proyecto de Formación SENA | Garantía de Calidad del Software
+  </div>
+</footer>
+
+</body>
+</html>
